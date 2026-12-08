@@ -1,5 +1,7 @@
 # Licht Sensor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Licht Sensor getestet.
+
 Die gemessene Helligkeit wird angezeigt.
 
 - schließe den Licht Sensor an Pin A0 auf dem Grove Shield an
@@ -10,4 +12,5 @@ Die gemessene Helligkeit wird angezeigt.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
+- dort erscheint z.B. `Helligkeit: 412`
 - je heller, desto größer der Wert
