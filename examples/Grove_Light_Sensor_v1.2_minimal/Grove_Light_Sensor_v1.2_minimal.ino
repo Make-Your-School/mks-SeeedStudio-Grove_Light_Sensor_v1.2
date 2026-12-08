@@ -22,7 +22,8 @@ void setup() {
 void loop() {
     // lese den analogen Pin: eine Zahl von 0 bis 1023
     int messwert = analogRead(sensorPin);
-    Serial.print("Helligkeit: ");
+    // Name:Wert ohne Leerzeichen - so versteht es auch der Serielle Plotter
+    Serial.print("Helligkeit:");
     Serial.println(messwert);
     delay(wartezeit);
 }
