@@ -1,3 +1,5 @@
+// minimal Beispiel für den Licht Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 void setup()
 {
