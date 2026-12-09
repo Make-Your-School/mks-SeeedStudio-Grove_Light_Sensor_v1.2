@@ -1,5 +1,6 @@
 // minimal Beispiel für den Licht Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Light_Sensor_v1.2
 
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = A0;
